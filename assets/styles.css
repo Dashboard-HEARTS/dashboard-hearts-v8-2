@@ -1,0 +1,57 @@
+:root { --navy:#003B5C; --blue:#006D8F; --cyan:#13A3B8; --ink:#18313F; --muted:#617484; --line:#DCE6EB; --wash:#F3F7F9; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--wash); font-family:Inter, "Segoe UI", Arial, sans-serif; }
+.page { min-height:100vh; }
+.hero { min-height:132px; padding:28px clamp(20px,5vw,72px); display:flex; align-items:center; justify-content:space-between; color:white; background:linear-gradient(125deg,var(--navy),var(--blue) 62%,var(--cyan)); box-shadow:0 8px 24px #003b5c30; }
+.institutional-hero { display:block; padding:18px clamp(20px,5vw,72px) 22px; background:white; color:var(--navy); border-bottom:7px solid var(--blue); box-shadow:0 5px 20px #003b5c22; }
+.denot-logo { display:block; width:min(1005px,100%); height:auto; margin:0 auto 17px; object-fit:contain; }
+.institutional-title { width:min(1400px,100%); margin:0 auto; display:flex; align-items:flex-end; justify-content:space-between; gap:24px; }
+.institutional-title h1 { max-width:1150px; margin:0; font-size:clamp(18px,2.05vw,29px); line-height:1.18; letter-spacing:-.015em; text-transform:uppercase; }
+.institutional-title small { flex:0 0 auto; color:var(--muted); font-size:12px; white-space:nowrap; }
+.hero>div:first-child { display:flex; align-items:center; gap:22px; }
+.brand-mark { width:76px; height:76px; border:2px solid #ffffff99; border-radius:22px; display:grid; place-items:center; font-weight:800; letter-spacing:.08em; background:#ffffff16; }
+.hero h1 { margin:0 0 6px; font-size:clamp(25px,3vw,38px); letter-spacing:-.03em; }
+.hero p { margin:0; color:#D9F4F8; }
+.shell { width:min(1680px,97vw); margin:24px auto; display:grid; grid-template-columns:320px minmax(0,1fr); gap:22px; align-items:start; }
+.filters,.workspace,.kpi-card,.method-card { background:#fff; border:1px solid var(--line); border-radius:16px; }
+.filters { padding:22px; position:sticky; top:16px; box-shadow:0 5px 20px #1731400d; }
+.filters h3 { margin-top:0; color:var(--navy); }
+.filters label { display:block; margin:19px 0 7px; font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+.filters p { font-size:13px; line-height:1.5; color:var(--muted); }
+.filters hr { border:0; border-top:1px solid var(--line); margin:22px 0; }
+.segmented label { display:inline-flex!important; margin:0 6px 0 0!important; text-transform:none!important; letter-spacing:0!important; color:var(--ink)!important; }
+.segmented input { margin-right:4px; accent-color:var(--blue); }
+.secondary-button { width:100%; margin-top:18px; padding:10px; color:var(--blue); border:1px solid var(--blue); background:white; border-radius:9px; font-weight:700; cursor:pointer; }
+.download-button { width:100%; margin:0 0 8px; padding:9px 10px; color:white; border:0; background:var(--blue); border-radius:9px; font-weight:700; cursor:pointer; }
+.download-button:hover { background:var(--navy); }
+.workspace { padding:20px; min-width:0; }
+.scope-note { padding:10px 13px; border-left:4px solid var(--cyan); background:#EAF8FA; border-radius:6px; color:var(--navy); font-weight:700; margin-bottom:15px; }
+.kpi-grid { display:grid; grid-template-columns:repeat(4,minmax(150px,1fr)); gap:13px; margin-bottom:18px; }
+.kpi-card { padding:17px 18px; box-shadow:0 3px 12px #18313f0a; }
+.kpi-card span,.kpi-card small { display:block; color:var(--muted); }
+.kpi-card span { font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.04em; }
+.kpi-card strong { display:block; margin:6px 0 3px; color:var(--navy); font-size:28px; }
+.kpi-card small { font-size:12px; }
+.content { padding-top:18px; }
+.graph-card { margin:0 0 16px; padding:8px 10px; border:1px solid var(--line); border-radius:14px; background:white; overflow:hidden; }
+.figure-note { margin:-5px 12px 10px; color:var(--muted); font-size:12px; }
+.cohort-note { margin:0 0 15px; padding:12px 14px; border-left:4px solid #16845B; border-radius:7px; background:#EAF7F1; color:#155C43; }
+.two-column { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.facility-profile { display:grid; grid-template-columns:minmax(280px,2fr) repeat(3,minmax(130px,1fr)); gap:12px; align-items:center; margin-bottom:16px; padding:16px; border:1px solid var(--line); border-left:5px solid var(--cyan); border-radius:14px; background:#F8FBFC; }
+.facility-profile h3,.facility-profile p { margin:0 0 4px; }
+.facility-profile>div:not(:first-child) strong,.facility-profile>div:not(:first-child) small { display:block; }
+.facility-profile>div:not(:first-child) strong { color:var(--navy); font-size:17px; }
+.facility-profile small { color:var(--muted); }
+.update-badge { display:flex; flex-direction:column; align-items:flex-end; gap:7px; color:#D9F4F8; }
+/* React Select virtualiza las opciones con altura fija. Una sola línea evita que
+   nombres largos invadan la opción siguiente; el texto completo aparece al pasar el cursor. */
+.facility-dropdown .VirtualizedSelectOption { height:38px!important; line-height:38px!important; white-space:nowrap!important; overflow:hidden!important; text-overflow:ellipsis!important; padding-top:0!important; padding-bottom:0!important; }
+.facility-dropdown .Select-menu-outer { min-width:360px; width:max-content; max-width:min(620px,85vw); z-index:9999; }
+.facility-dropdown .Select-value-label { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
+.method-card { padding:20px; border-left:5px solid var(--cyan); margin-bottom:20px; }
+.method-card h2 { margin-top:0; }
+.tab { border:0!important; border-bottom:3px solid transparent!important; background:white!important; padding:13px 8px!important; font-weight:650!important; }
+.tab--selected { color:var(--blue)!important; border-bottom-color:var(--cyan)!important; }
+footer { padding:25px; text-align:center; color:var(--muted); font-size:12px; }
+@media (max-width:1100px) { .shell{grid-template-columns:1fr}.filters{position:static}.kpi-grid{grid-template-columns:repeat(2,1fr)}.two-column{grid-template-columns:1fr}.facility-profile{grid-template-columns:1fr 1fr}.facility-dropdown .Select-menu-outer{min-width:100%;width:100%;max-width:100%}.institutional-title{display:block}.institutional-title small{display:block;margin-top:10px} }
+@media (max-width:560px) { .shell{width:100%;margin:0}.filters,.workspace{border-radius:0}.kpi-grid{grid-template-columns:1fr}.institutional-hero{padding:14px 12px 18px}.institutional-title h1{font-size:17px}.workspace{padding:13px} }

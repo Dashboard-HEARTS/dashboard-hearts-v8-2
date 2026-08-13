@@ -1,0 +1,2 @@
+"""Componentes del dashboard HEARTS."""
+
